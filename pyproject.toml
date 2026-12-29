@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.scripts]
-evidenceguard = "evidenceguard:main"
+evidenceguard-gui = "evidenceguard_gui:main"
 
 [tool.setuptools]
 py-modules = ["evidenceguard"]
